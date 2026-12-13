@@ -8,7 +8,7 @@
 
 A lightweight static analyzer (CLI) to audit infrastructure configs, `Dockerfile`s, Ansible playbooks, shell scripts, and source code for **Post-Quantum Cryptography (PQC)** readiness and legacy primitives ahead of the **March 2027 ECDSA P-256 deprecation deadline**.
 
-![CLI Demo (English)](img/preview-eng.jpg)
+![CLI Demo (English)](img/preview-eng.png)
 
 ### What It Detects
 
@@ -48,7 +48,7 @@ Inline suppression is supported via `# crypto-lint: ignore` on any line.
 
 Лёгкий статический анализатор (CLI) для проверки инфраструктурных конфигов, `Dockerfile`, Ansible-плейбуков, скриптов и исходного кода на готовность к **постквантовой криптографии (PQC)** и наличие устаревающих примитивов к **дедлайну отказа от ECDSA P-256 в марте 2027 года**.
 
-![Пример вывода CLI (Русский)](img/preview-ru.jpg)
+![Пример вывода CLI (Русский)](img/preview-ru.png)
 
 ### Что проверяет
 
