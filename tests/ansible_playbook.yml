@@ -1,0 +1,10 @@
+- name: Generate legacy TLS private key
+  community.crypto.openssl_privatekey:
+    path: /etc/ssl/private/service.key
+    type: RSA
+    size: 2048
+
+- name: Configure Nginx ECDH curve
+  ansible.builtin.lineinfile:
+    path: /etc/nginx/conf.d/ssl.conf
+    line: "ssl_ecdh_curve secp256r1;"
